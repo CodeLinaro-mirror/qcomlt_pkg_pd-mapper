@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with=systemd
+
+# disable tests
+override_dh_auto_test:
+
+override_dh_auto_install:
+	dh_auto_install -- prefix=/usr servicedir=/lib/systemd/system
