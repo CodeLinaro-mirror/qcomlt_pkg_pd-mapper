@@ -1,3 +1,12 @@
+pd-mapper (0.0+0+d7fe25f-1) unstable; urgency=medium
+
+  New upstream version, changes,
+
+  d7fe25f (upstream/master) pd-mapper: Include limits.h for PATH_MAX
+  1bcf3c8 Fix an out-of-bounds read in assoc_next.
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Wed, 02 Dec 2020 15:12:09 -0600
+
 pd-mapper (0.0+0+ab5074f-1) unstable; urgency=medium
 
   * Update to latest rev, changes:
