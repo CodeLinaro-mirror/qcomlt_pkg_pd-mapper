@@ -1,3 +1,10 @@
+pd-mapper (0.0+11gd7fe25f-1) unstable; urgency=medium
+
+   * Update versioning, get using "git describe --match v0.* --tags" on
+     upstream revision.
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Fri, 29 Jan 2021 10:49:42 -0600
+
 pd-mapper (0.0+0+d7fe25f-1) unstable; urgency=medium
 
   New upstream version, changes,
